@@ -1,0 +1,45 @@
+# Visual Studio Artifact
+.vs/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj
+*.vcxproj.filters
+*.sln
+
+# C++ binary / object files
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.aps
+*.dll
+*.lib
+*.exp
+
+# CMake build directories (auto-generated from CMakeLists.txt)
+build/
+wasm-build/
+wasm-cmake-build/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Emscripten / WebAssembly build output
+*.wasm
+*.wasm.map
+
+# その他
+Thumbs.db
+nul
+*.log
